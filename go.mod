@@ -8,7 +8,7 @@ require (
 	github.com/PuerkitoBio/goquery v1.14.0
 	github.com/gocolly/colly v1.2.0
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.64.0
 )
 
 require (
